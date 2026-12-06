@@ -48,5 +48,6 @@ I updated the register to v0.2 and assigned owners by role. You haven't given me
 - Approver is still pending on every entry.
 
 The Coordinator holds both orders 4 and 15, so one person carries the register and the change log. Send me the real names for the four roles and I'll replace the role labels and log that change as v0.3.
+696a7b56a872592700a4863ce864f5362fe8f03a
 
 
